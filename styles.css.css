@@ -1,0 +1,58 @@
+
+/* Page background */
+body {
+  background-color: #e8eef5;
+  font-family: Arial, sans-serif;
+}
+
+/* Main blog card */
+.blog-post-card {
+  background-color: white;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  overflow: hidden;
+  margin: 50px auto;
+}
+
+/* Blog image */
+.post-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 4px solid #4f46e5;
+}
+
+/* Content inside the card */
+.post-content {
+  padding: 20px;
+}
+
+/* Blog title */
+.post-title {
+  color: #24324a;
+  margin: 15px;
+}
+
+/* Blog description */
+.post-excerpt {
+  color: #586579;
+  margin: 15px;
+  line-height: 1.6;
+}
+
+/* Read More button */
+.read-more {
+  display: inline-block;
+  color: white;
+  background-color: #4f46e5;
+  margin: 15px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Hover effect */
+.read-more:hover {
+  background-color: #3730a3;
+}
