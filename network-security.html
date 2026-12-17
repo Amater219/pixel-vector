@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Security | Cyber Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="course.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><nav class="container nav-container">
+        <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
+        <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
+    </nav></header>
+    <main>
+        <section class="course-hero"><div class="container"><a class="course-back" href="index.html#courses">← All courses</a><span class="course-eyebrow">COURSE 02 · NETWORKS</span><h1>Network Security 🌐</h1><p>Understand how devices communicate and how layered controls help protect networks, data, and services from misuse and disruption.</p><a class="btn btn-primary" href="#quiz">Take the quiz ↓</a></div></section>
+        <section class="course-content"><div class="container"><h2>Course notes</h2><div class="lesson-grid">
+            <article class="lesson-card"><span>01</span><h3>Protocols and traffic</h3><p>Protocols define how devices exchange information. Network traffic includes connection metadata and data flows; monitoring helps administrators spot unusual patterns.</p></article>
+            <article class="lesson-card"><span>02</span><h3>Firewalls and segmentation</h3><p>Firewalls apply rules to network connections. Segmentation separates systems into zones so a problem in one area is less likely to affect everything else.</p></article>
+            <article class="lesson-card"><span>03</span><h3>Layered protection</h3><p>Secure configuration, updates, encryption, access controls, and monitoring work together. No single control can prevent every kind of incident.</p></article>
+        </div></div></section>
+        <section class="quiz-section" id="quiz"><div class="container"><h2>Knowledge check</h2><p class="quiz-intro">Choose one answer for each question, then check your score.</p><form class="quiz-form">
+            <fieldset class="quiz-question" data-answer="a" data-explanation="Protocols define agreed rules for communication."><legend>1. What is a network protocol?</legend><label class="quiz-option"><input type="radio" name="q1" value="a" required> A set of rules for exchanging data</label><label class="quiz-option"><input type="radio" name="q1" value="b"> A type of monitor</label><label class="quiz-option"><input type="radio" name="q1" value="c"> A physical security badge</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="c" data-explanation="Firewalls enforce rules for permitted network connections."><legend>2. What is a common role of a firewall?</legend><label class="quiz-option"><input type="radio" name="q2" value="a" required> Automatically repair every device</label><label class="quiz-option"><input type="radio" name="q2" value="b"> Replace software updates</label><label class="quiz-option"><input type="radio" name="q2" value="c"> Filter network traffic according to rules</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="b" data-explanation="Segmentation limits unnecessary paths between network areas."><legend>3. Why segment a network?</legend><label class="quiz-option"><input type="radio" name="q3" value="a" required> To make every device publicly reachable</label><label class="quiz-option"><input type="radio" name="q3" value="b"> To isolate areas and limit the spread of problems</label><label class="quiz-option"><input type="radio" name="q3" value="c"> To remove the need for access controls</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="a" data-explanation="Layered defenses provide multiple complementary safeguards."><legend>4. Which is a good network security approach?</legend><label class="quiz-option"><input type="radio" name="q4" value="a" required> Combine updates, access controls, encryption, and monitoring</label><label class="quiz-option"><input type="radio" name="q4" value="b"> Rely on one control forever</label><label class="quiz-option"><input type="radio" name="q4" value="c"> Disable monitoring</label><p class="question-feedback"></p></fieldset>
+            <button class="btn btn-primary" type="submit">Check answers</button><p class="quiz-result" aria-live="polite"></p>
+        </form></div></section>
+    </main>
+</body>
+</html>
