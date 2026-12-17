@@ -744,6 +744,103 @@ a {
 
 
 /* =========================================
+   13. ACCOUNT FORMS
+   ========================================= */
+
+.account-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px;
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(14, 116, 144, 0.18), transparent 42%),
+        radial-gradient(ellipse at 85% 85%, rgba(34, 211, 166, 0.1), transparent 38%),
+        var(--bg-main);
+}
+
+.account-panel {
+    width: min(440px, 100%);
+    padding: 36px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.account-panel .logo {
+    margin-bottom: 32px;
+}
+
+.account-panel h1 {
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.account-intro,
+.account-switch {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.account-form {
+    display: grid;
+    gap: 18px;
+    margin: 28px 0 20px;
+}
+
+.account-form label {
+    display: grid;
+    gap: 7px;
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.account-form input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    color: var(--text-main);
+    background: var(--bg-main);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+}
+
+.account-form input:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.account-form .btn {
+    border: 0;
+}
+
+.account-switch a,
+.account-home {
+    color: var(--primary);
+}
+
+.account-notice {
+    min-height: 24px;
+    color: var(--accent);
+    font-size: 13px;
+}
+
+.account-home {
+    display: inline-block;
+    margin-top: 24px;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .account-panel {
+        padding: 26px 22px;
+    }
+}
+
+
+/* =========================================
    12. RESPONSIVE DESIGN — TABLETS
    ========================================= */
 
