@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an Account | Cyber Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="account-page">
+    <main class="account-panel">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🛡️</span>
+            Cyber<span>Academy</span>
+        </a>
+
+        <h1>Join Cyber Academy</h1>
+        <p class="account-intro">Create an account to begin your learning journey.</p>
+
+        <form class="account-form" id="register-form">
+            <label for="name">Your name
+                <input id="name" name="name" type="text" autocomplete="name" required>
+            </label>
+            <label for="email">Email address
+                <input id="email" name="email" type="email" autocomplete="email" required>
+            </label>
+            <label for="password">Password
+                <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            </label>
+            <button class="btn btn-primary" type="submit">Get Started</button>
+            <p class="account-notice" id="form-notice" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="account-switch">Already have an account? <a href="login.html">Login</a></p>
+        <a class="account-home" href="index.html">← Back to home</a>
+    </main>
+
+    <script>
+        document.getElementById("register-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("password").value = "";
+            document.getElementById("form-notice").textContent = "Registration is not connected yet. Please try again when account creation is available.";
+        });
+    </script>
+</body>
+</html>
