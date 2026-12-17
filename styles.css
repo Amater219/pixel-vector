@@ -841,6 +841,171 @@ a {
 
 
 /* =========================================
+   14. COURSE LESSONS AND QUIZZES
+   ========================================= */
+
+.course-hero {
+    padding: 76px 0;
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(14, 116, 144, 0.18), transparent 45%),
+        var(--bg-main);
+}
+
+.course-hero .container {
+    max-width: 900px;
+}
+
+.course-back {
+    display: inline-block;
+    margin-bottom: 32px;
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.course-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.course-hero h1 {
+    margin-bottom: 16px;
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.12;
+}
+
+.course-hero p {
+    max-width: 680px;
+    margin-bottom: 26px;
+    color: var(--text-secondary);
+}
+
+.course-content {
+    padding: 72px 0;
+    background: var(--bg-secondary);
+}
+
+.course-content h2,
+.quiz-section h2 {
+    margin-bottom: 24px;
+    font-size: 30px;
+}
+
+.lesson-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.lesson-card {
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.lesson-card > span {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.lesson-card h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.lesson-card p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.quiz-section {
+    padding: 72px 0;
+}
+
+.quiz-section .container {
+    max-width: 850px;
+}
+
+.quiz-intro {
+    margin: -12px 0 28px;
+    color: var(--text-secondary);
+}
+
+.quiz-form {
+    display: grid;
+    gap: 16px;
+}
+
+.quiz-question {
+    min-width: 0;
+    padding: 20px 22px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg-card);
+}
+
+.quiz-question legend {
+    padding: 0 6px;
+    font-weight: 700;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 12px 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.quiz-option input {
+    flex: 0 0 auto;
+    margin-top: 5px;
+    accent-color: var(--accent);
+}
+
+.question-feedback {
+    min-height: 0;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.quiz-question.is-correct .question-feedback {
+    color: var(--accent);
+}
+
+.quiz-question.is-incorrect .question-feedback {
+    color: #fda4af;
+}
+
+.quiz-result {
+    min-height: 24px;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+@media (max-width: 760px) {
+    .lesson-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .course-hero,
+    .course-content,
+    .quiz-section {
+        padding-top: 52px;
+        padding-bottom: 52px;
+    }
+}
+
+
+/* =========================================
    12. RESPONSIVE DESIGN — TABLETS
    ========================================= */
 
