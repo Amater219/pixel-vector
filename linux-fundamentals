@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Fundamentals | Cyber Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="course.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><nav class="container nav-container">
+        <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
+        <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
+    </nav></header>
+    <main>
+        <section class="course-hero"><div class="container"><a class="course-back" href="index.html#courses">← All courses</a><span class="course-eyebrow">COURSE 05 · COMMAND LINE</span><h1>Linux Fundamentals 🐧</h1><p>Get comfortable with the Linux filesystem, everyday terminal navigation, and the permission model that helps protect files and services.</p><a class="btn btn-primary" href="#quiz">Take the quiz ↓</a></div></section>
+        <section class="course-content"><div class="container"><h2>Course notes</h2><div class="lesson-grid">
+            <article class="lesson-card"><span>01</span><h3>Navigate files</h3><p><code>pwd</code> prints the current directory, <code>ls</code> lists its contents, and <code>cd</code> changes directories. Paths can be absolute or relative to your current location.</p></article>
+            <article class="lesson-card"><span>02</span><h3>Understand permissions</h3><p>Linux permissions describe read, write, and execute access for the file owner, group, and other users. Grant only the access a task actually requires.</p></article>
+            <article class="lesson-card"><span>03</span><h3>Use the shell carefully</h3><p>The shell runs commands and passes their output along. Read commands before running them, especially when they modify or remove files, and use practice directories for learning.</p></article>
+        </div></div></section>
+        <section class="quiz-section" id="quiz"><div class="container"><h2>Knowledge check</h2><p class="quiz-intro">Choose one answer for each question, then check your score.</p><form class="quiz-form">
+            <fieldset class="quiz-question" data-answer="a" data-explanation="pwd prints the current working directory."><legend>1. Which command shows your current directory?</legend><label class="quiz-option"><input type="radio" name="q1" value="a" required> pwd</label><label class="quiz-option"><input type="radio" name="q1" value="b"> cd</label><label class="quiz-option"><input type="radio" name="q1" value="c"> mkdir</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="c" data-explanation="ls lists the contents of a directory."><legend>2. Which command lists directory contents?</legend><label class="quiz-option"><input type="radio" name="q2" value="a" required> pwd</label><label class="quiz-option"><input type="radio" name="q2" value="b"> cd</label><label class="quiz-option"><input type="radio" name="q2" value="c"> ls</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="b" data-explanation="Linux permissions include read, write, and execute for user classes."><legend>3. Which set describes common file permissions?</legend><label class="quiz-option"><input type="radio" name="q3" value="a" required> Open, closed, hidden</label><label class="quiz-option"><input type="radio" name="q3" value="b"> Read, write, execute</label><label class="quiz-option"><input type="radio" name="q3" value="c"> Copy, paste, print</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="a" data-explanation="Reviewing commands is important, particularly before file-changing operations."><legend>4. What is a good habit before running a command that changes files?</legend><label class="quiz-option"><input type="radio" name="q4" value="a" required> Understand what it will do and check the target</label><label class="quiz-option"><input type="radio" name="q4" value="b"> Run it with elevated privileges by default</label><label class="quiz-option"><input type="radio" name="q4" value="c"> Ignore its options</label><p class="question-feedback"></p></fieldset>
+            <button class="btn btn-primary" type="submit">Check answers</button><p class="quiz-result" aria-live="polite"></p>
+        </form></div></section>
+    </main>
+</body>
+</html>
