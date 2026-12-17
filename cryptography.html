@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptography | Cyber Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="course.js" defer></script>
+</head>
+<body>
+    <header class="site-header"><nav class="container nav-container">
+        <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
+        <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
+    </nav></header>
+    <main>
+        <section class="course-hero"><div class="container"><a class="course-back" href="index.html#courses">← All courses</a><span class="course-eyebrow">COURSE 03 · INFORMATION PROTECTION</span><h1>Cryptography 🔐</h1><p>Explore how cryptographic methods protect confidentiality, verify integrity, and help establish trust in digital communication.</p><a class="btn btn-primary" href="#quiz">Take the quiz ↓</a></div></section>
+        <section class="course-content"><div class="container"><h2>Course notes</h2><div class="lesson-grid">
+            <article class="lesson-card"><span>01</span><h3>Encryption and decryption</h3><p>Encryption transforms readable information into ciphertext using an algorithm and key. Decryption uses the appropriate key to recover the original information.</p></article>
+            <article class="lesson-card"><span>02</span><h3>Keys and trust</h3><p>Symmetric encryption uses a shared secret key. Public-key cryptography uses a related public and private key pair for tasks such as secure key exchange and digital signatures.</p></article>
+            <article class="lesson-card"><span>03</span><h3>Integrity and hashes</h3><p>Cryptographic hashes produce a fixed-length digest used to detect changes. A hash is not encryption and cannot be reversed to retrieve the original content.</p></article>
+        </div></div></section>
+        <section class="quiz-section" id="quiz"><div class="container"><h2>Knowledge check</h2><p class="quiz-intro">Choose one answer for each question, then check your score.</p><form class="quiz-form">
+            <fieldset class="quiz-question" data-answer="b" data-explanation="Encryption protects confidentiality by making data unreadable without the key."><legend>1. What does encryption primarily do?</legend><label class="quiz-option"><input type="radio" name="q1" value="a" required> Deletes duplicate files</label><label class="quiz-option"><input type="radio" name="q1" value="b"> Transforms data so it is unreadable without a key</label><label class="quiz-option"><input type="radio" name="q1" value="c"> Guarantees a device is malware-free</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="a" data-explanation="Symmetric encryption uses the same shared secret key for both operations."><legend>2. What characterizes symmetric encryption?</legend><label class="quiz-option"><input type="radio" name="q2" value="a" required> The same secret key is used to encrypt and decrypt</label><label class="quiz-option"><input type="radio" name="q2" value="b"> It uses no key</label><label class="quiz-option"><input type="radio" name="q2" value="c"> It only works on printed documents</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="c" data-explanation="A hash is a one-way digest used to help verify data integrity."><legend>3. What is a cryptographic hash commonly used for?</legend><label class="quiz-option"><input type="radio" name="q3" value="a" required> Reversibly hiding data like encryption</label><label class="quiz-option"><input type="radio" name="q3" value="b"> Managing network cables</label><label class="quiz-option"><input type="radio" name="q3" value="c"> Detecting whether data has changed</label><p class="question-feedback"></p></fieldset>
+            <fieldset class="quiz-question" data-answer="b" data-explanation="A digital signature can help verify origin and detect unauthorized changes."><legend>4. What can a digital signature help verify?</legend><label class="quiz-option"><input type="radio" name="q4" value="a" required> The physical location of a laptop</label><label class="quiz-option"><input type="radio" name="q4" value="b"> Authenticity and integrity of signed data</label><label class="quiz-option"><input type="radio" name="q4" value="c"> That a message is secret without encryption</label><p class="question-feedback"></p></fieldset>
+            <button class="btn btn-primary" type="submit">Check answers</button><p class="quiz-result" aria-live="polite"></p>
+        </form></div></section>
+    </main>
+</body>
+</html>
