@@ -4,20 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ethical Hacking | Cyber Academy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="styles.css">
     <script src="course.js" defer></script>
 </head>
 <body>
     <header class="site-header">
-        <nav class="container nav-container">
+        <nav class="container nav-container flex items-center justify-between">
             <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
             <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
             <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
         </nav>
     </header>
     <main>
-        <section class="course-hero"><div class="container">
-            <a class="course-back" href="index.html#courses">← All courses</a>
+        <section class="course-hero"><div class="container flex flex-col gap-2">
+            <a class="course-back inline-flex items-center" href="index.html#courses">← All courses</a>
             <span class="course-eyebrow">COURSE 01 · AUTHORIZED SECURITY TESTING</span>
             <h1>Ethical Hacking 💻</h1>
             <p>Learn how security professionals assess systems with permission, document risks, and help organizations strengthen their defenses. Practice only in systems you own or have explicit authorization to test.</p>
