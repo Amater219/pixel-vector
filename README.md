@@ -1,36 +1,79 @@
-
-
 # Cyber Academy
 
-A small cybersecurity learning website built with HTML, CSS, and vanilla JavaScript. It contains course notes and interactive knowledge checks for beginner topics.
+## Project Description
 
-## Run locally
+Cyber Academy is a web platform focused on cybersecurity education and learning resources. It provides introductory lessons, practical course summaries, knowledge quizzes, and client-side account form demonstrations.
 
-Open `index.html` in a browser, or open the project folder in VS Code and use the Live Server extension. No build step or package installation is required.
+## Author Information
 
-Some pages load Tailwind CSS from jsDelivr, so those utility styles require an internet connection. The site's main design is in `styles.css`.
+- Full Name: Анарбеков Абдурафи
+- Group: Cybersecurity-25-9
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Tailwind CSS
+
+## Features
+
+- User Registration
+- User Login
+- Form Validation
+- Responsive Design
+- Cybersecurity Learning Resources
+- Interactive course quizzes
+- Courses for ethical hacking, network security, cryptography, CTF practice, Linux fundamentals, and digital defense
+
+## Installation and Usage
+
+No package installation or build step is required.
+
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` directly in a browser, or run the folder with the Live Server extension.
+4. Use the navigation to open course pages and the registration or login demonstrations.
+
+Tailwind CSS is loaded in the browser from jsDelivr, so utility styles require an internet connection. The shared visual fallback is maintained in `styles.css`.
+
+## Registration
+
+The registration form validates:
+
+- First name and last name
+- Email address format
+- International-style phone number format
+- Password length and confirmation
+- Acceptance of the Terms and Conditions
+
+Registration is a front-end demonstration. It does not store or transmit account data because the project has no backend or database.
 
 ## Courses
 
-- [Ethical Hacking](ethical-hacking.html): authorization, scope, responsible testing, and reporting.
-- [Network Security](network-security.html): protocols, firewalls, segmentation, and layered defenses.
-- [Cryptography](cryptography.html): encryption, keys, hashes, and digital signatures.
-- [CTF Challenges](ctf-challenges.html): safe, scoped practice and problem-solving.
-- [Linux Fundamentals](linux-fundamentals.html): terminal navigation, files, and permissions.
-- [Digital Defense](digital-defense.html): authentication, updates, backups, and phishing awareness.
+- [Ethical Hacking](ethical-hacking.html) — authorization, scope, responsible testing, and reporting
+- [Network Security](network-security.html) — protocols, firewalls, segmentation, and layered defenses
+- [Cryptography](cryptography.html) — encryption, keys, hashes, and digital signatures
+- [CTF Challenges](ctf-challenges.html) — safe, scoped practice and problem-solving
+- [Linux Fundamentals](linux-fundamentals.html) — terminal navigation, files, and permissions
+- [Digital Defense](digital-defense.html) — authentication, updates, backups, and phishing awareness
 
-Each course page includes lesson notes and a four-question quiz. Select an answer for each question and choose **Check answers** to see feedback and your score. Quiz results are calculated in the browser and are not saved.
+Select an answer for each quiz question and choose **Check answers** to see feedback and your score.
 
-## Project files
+## Project Structure
 
-- `index.html` — homepage and course directory.
-- `styles.css` — shared layout and visual styles.
-- `course.js` — shared quiz scoring and feedback behavior.
-- `login.html` and `register.html` — account form demos.
-- `*-*.html` — individual course pages.
+- `index.html` — homepage and course directory
+- `styles.css` — shared layout and visual styles
+- `course.js` — shared quiz scoring and feedback behavior
+- `login.html` and `register.html` — account form demonstrations
+- `*-*.html` — individual course pages
 
-## Current limitations
+## Deployment
 
-Login and registration are front-end demonstrations only. No account data is stored or sent, and there is no authentication server or database. Course completion and quiz scores are not persisted between visits.
+The source repository is published at: https://github.com/Amater219/CYBER-COURSE-PROJECT
+
+No verified Vercel deployment URL is stored in the project configuration. Add the Vercel project URL here after confirming it is published.
+
+## Security Notice
 
 Only test security concepts in systems you own or have explicit authorization to assess. CTF exercises should remain within their provided challenge environments.
