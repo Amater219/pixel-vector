@@ -7,39 +7,140 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="account-page">
-    <main class="account-panel">
-        <a href="index.html" class="logo">
-            <span class="logo-icon">🛡️</span>
+<body class="account-page min-h-screen bg-slate-950 px-4 py-8 text-slate-100">
+    <main class="account-panel w-full max-w-2xl rounded-xl border border-slate-700/60 bg-slate-900 p-6 shadow-2xl sm:p-9">
+        <a href="index.html" class="logo mb-6 inline-flex items-center gap-2 text-xl font-bold">
+            <span class="logo-icon text-2xl">🛡️</span>
             Cyber<span>Academy</span>
         </a>
 
-        <h1>Join Cyber Academy</h1>
-        <p class="account-intro">Create an account to begin your learning journey.</p>
+        <h1 class="mb-2 text-3xl font-bold text-white">Join Cyber Academy</h1>
+        <p class="account-intro text-sm text-slate-400">Create an account to begin your learning journey.</p>
 
-        <form class="account-form" id="register-form">
-            <label for="name">Your name
-                <input id="name" name="name" type="text" autocomplete="name" required>
-            </label>
-            <label for="email">Email address
-                <input id="email" name="email" type="email" autocomplete="email" required>
-            </label>
-            <label for="password">Password
-                <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
-            </label>
-            <button class="btn btn-primary" type="submit">Get Started</button>
-            <p class="account-notice" id="form-notice" role="status" aria-live="polite"></p>
+        <form class="account-form mt-6 grid gap-5" id="register-form" novalidate>
+            <div class="grid gap-5 sm:grid-cols-2">
+                <label for="first-name" class="grid gap-2 text-sm font-semibold">First Name
+                    <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="first-name" name="firstName" type="text" autocomplete="given-name" placeholder="Abdurafi" required>
+                    <span class="field-error text-xs font-normal text-red-400" id="first-name-error"></span>
+                </label>
+
+                <label for="last-name" class="grid gap-2 text-sm font-semibold">Last Name
+                    <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="last-name" name="lastName" type="text" autocomplete="family-name" placeholder="Anarbekov" required>
+                    <span class="field-error text-xs font-normal text-red-400" id="last-name-error"></span>
+                </label>
+
+                <label for="email" class="grid gap-2 text-sm font-semibold">Email Address
+                    <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+                    <span class="field-error text-xs font-normal text-red-400" id="email-error"></span>
+                </label>
+
+                <label for="phone" class="grid gap-2 text-sm font-semibold">Phone Number
+                    <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 555 123 456" required>
+                    <span class="field-error text-xs font-normal text-red-400" id="phone-error"></span>
+                </label>
+
+                <label for="password" class="grid gap-2 text-sm font-semibold">Password
+                    <span class="relative">
+                        <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 pr-20 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+                        <button class="password-toggle absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-xs font-semibold text-sky-300 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-400" type="button" data-target="password" aria-label="Show password" aria-pressed="false">Show</button>
+                    </span>
+                    <span class="field-error text-xs font-normal text-red-400" id="password-error"></span>
+                </label>
+
+                <label for="confirm-password" class="grid gap-2 text-sm font-semibold">Confirm Password
+                    <span class="relative">
+                        <input class="min-h-11 w-full rounded-md border border-slate-600 bg-slate-950 px-3 py-2 pr-20 text-slate-100 placeholder:text-slate-500 focus:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/40" id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" placeholder="Repeat your password" required>
+                        <button class="password-toggle absolute right-2 top-1/2 -translate-y-1/2 rounded px-2 py-1 text-xs font-semibold text-sky-300 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-sky-400" type="button" data-target="confirm-password" aria-label="Show confirm password" aria-pressed="false">Show</button>
+                    </span>
+                    <span class="field-error text-xs font-normal text-red-400" id="confirm-password-error"></span>
+                </label>
+            </div>
+
+            <div>
+                <label class="flex cursor-pointer items-start gap-3 text-sm text-slate-300" for="terms">
+                    <input class="mt-1 h-4 w-4 rounded border-slate-500 bg-slate-950 text-sky-500 focus:ring-sky-400" id="terms" name="terms" type="checkbox" required>
+                    <span>I agree to the <a class="text-sky-400 hover:text-sky-300 hover:underline" href="#terms-text">Terms and Conditions</a>.</span>
+                </label>
+                <span class="field-error mt-1 block text-xs text-red-400" id="terms-error"></span>
+                <span id="terms-text" class="sr-only">Terms and Conditions: this demonstration stores no account information on a server.</span>
+            </div>
+
+            <button class="btn btn-primary w-full rounded-md px-5 py-3 font-bold transition hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-sky-300" type="submit">Create Account</button>
+            <p class="account-notice min-h-6 text-sm font-medium" id="form-notice" role="status" aria-live="polite"></p>
         </form>
 
-        <p class="account-switch">Already have an account? <a href="login.html">Login</a></p>
-        <a class="account-home" href="index.html">← Back to home</a>
+        <p class="account-switch text-sm text-slate-400">Already have an account? <a class="font-semibold text-sky-400 hover:text-sky-300" href="login.html">Login</a></p>
+        <a class="account-home mt-5 inline-block text-sm text-sky-400 hover:text-sky-300" href="index.html">← Back to home</a>
     </main>
 
     <script>
-        document.getElementById("register-form").addEventListener("submit", function (event) {
+        const form = document.getElementById("register-form");
+        const notice = document.getElementById("form-notice");
+
+        function setError(fieldId, message) {
+            const field = document.getElementById(fieldId);
+            const error = document.getElementById(fieldId + "-error");
+            field.setAttribute("aria-invalid", message ? "true" : "false");
+            if (error) error.textContent = message;
+            if (message) field.classList.add("border-red-400", "ring-1", "ring-red-400/40");
+            else field.classList.remove("border-red-400", "ring-1", "ring-red-400/40");
+        }
+
+        function validateForm() {
+            const firstName = document.getElementById("first-name");
+            const lastName = document.getElementById("last-name");
+            const email = document.getElementById("email");
+            const phone = document.getElementById("phone");
+            const password = document.getElementById("password");
+            const confirmPassword = document.getElementById("confirm-password");
+            const terms = document.getElementById("terms");
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+            const phonePattern = /^\+?[0-9](?:[0-9\s().-]{7,}[0-9])$/;
+
+            setError("first-name", firstName.value.trim() ? "" : "First name is required.");
+            setError("last-name", lastName.value.trim() ? "" : "Last name is required.");
+            setError("email", !email.value.trim() ? "Email address is required." : !emailPattern.test(email.value.trim()) ? "Enter a valid email address." : "");
+            setError("phone", !phone.value.trim() ? "Phone number is required." : !phonePattern.test(phone.value.trim()) ? "Enter a valid phone number." : "");
+            setError("password", !password.value ? "Password is required." : password.value.length < 8 ? "Password must be at least 8 characters." : "");
+            setError("confirm-password", !confirmPassword.value ? "Please confirm your password." : confirmPassword.value !== password.value ? "Passwords do not match." : "");
+
+            const termsError = document.getElementById("terms-error");
+            termsError.textContent = terms.checked ? "" : "You must accept the Terms and Conditions.";
+            terms.setAttribute("aria-invalid", terms.checked ? "false" : "true");
+
+            return form.querySelector('[aria-invalid="true"]') === null;
+        }
+
+        document.querySelectorAll(".password-toggle").forEach(function (button) {
+            button.addEventListener("click", function () {
+                const input = document.getElementById(button.dataset.target);
+                const show = input.type === "password";
+                input.type = show ? "text" : "password";
+                button.textContent = show ? "Hide" : "Show";
+                button.setAttribute("aria-label", show ? "Hide password" : "Show password");
+                button.setAttribute("aria-pressed", show ? "true" : "false");
+            });
+        });
+
+        form.addEventListener("input", function (event) {
+            notice.textContent = "";
+            notice.className = "account-notice min-h-6 text-sm font-medium";
+            if (["first-name", "last-name", "email", "phone", "password", "confirm-password"].includes(event.target.id) || event.target.id === "terms") validateForm();
+        });
+
+        form.addEventListener("submit", function (event) {
             event.preventDefault();
-            document.getElementById("password").value = "";
-            document.getElementById("form-notice").textContent = "Registration is not connected yet. Please try again when account creation is available.";
+            if (!validateForm()) {
+                notice.textContent = "Please correct the highlighted fields.";
+                notice.className = "account-notice min-h-6 text-sm font-medium text-red-400";
+                const firstInvalid = form.querySelector('[aria-invalid="true"]');
+                if (firstInvalid) firstInvalid.focus();
+                return;
+            }
+
+            notice.textContent = "Registration information is valid. Account creation is a front-end demo; no data was sent or stored.";
+            notice.className = "account-notice min-h-6 text-sm font-medium text-emerald-400";
         });
     </script>
 </body>
