@@ -3,31 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Defense | Cyber Academy</title>
+    <title>Ethical Hacking | Cyber Academy</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="styles.css">
     <script src="course.js" defer></script>
 </head>
 <body>
-    <header class="site-header"><nav class="container nav-container">
-        <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
-        <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
-        <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
-    </nav></header>
+    <header class="site-header">
+        <nav class="container nav-container flex items-center justify-between">
+            <a href="index.html" class="logo"><span class="logo-icon">🛡️</span>Cyber<span>Academy</span></a>
+            <div class="nav-links"><a href="index.html">Home</a><a href="index.html#courses">Courses</a></div>
+            <div class="nav-buttons"><a href="login.html" class="login-link">Login</a><a href="register.html" class="btn btn-primary">Get Started</a></div>
+        </nav>
+    </header>
     <main>
-        <section class="course-hero"><div class="container"><a class="course-back" href="index.html#courses">← All courses</a><span class="course-eyebrow">COURSE 06 · PERSONAL AND ORGANIZATIONAL SAFETY</span><h1>Digital Defense 🛡️</h1><p>Build practical habits for protecting accounts, devices, and personal information. Good defense combines thoughtful choices with reliable technical safeguards.</p><a class="btn btn-primary" href="#quiz">Take the quiz ↓</a></div></section>
-        <section class="course-content"><div class="container"><h2>Course notes</h2><div class="lesson-grid">
-            <article class="lesson-card"><span>01</span><h3>Stronger authentication</h3><p>Use unique passwords with a password manager and enable multifactor authentication where available. Never share one-time codes or approve unexpected sign-in prompts.</p></article>
-            <article class="lesson-card"><span>02</span><h3>Updates and backups</h3><p>Install updates from trusted sources to receive security fixes. Keep important files backed up, and occasionally check that you can restore them.</p></article>
-            <article class="lesson-card"><span>03</span><h3>Recognize suspicious requests</h3><p>Pause before opening unexpected links or attachments. Verify unusual requests through a separate trusted channel, and report suspected incidents promptly.</p></article>
-        </div></div></section>
-        <section class="quiz-section" id="quiz"><div class="container"><h2>Knowledge check</h2><p class="quiz-intro">Choose one answer for each question, then check your score.</p><form class="quiz-form">
-            <fieldset class="quiz-question" data-answer="b" data-explanation="Unique passwords limit the impact if another service is breached."><legend>1. Why use a unique password for each account?</legend><label class="quiz-option"><input type="radio" name="q1" value="a" required> It makes updates unnecessary</label><label class="quiz-option"><input type="radio" name="q1" value="b"> A breach at one service is less likely to expose other accounts</label><label class="quiz-option"><input type="radio" name="q1" value="c"> It allows passwords to be shared safely</label><p class="question-feedback"></p></fieldset>
-            <fieldset class="quiz-question" data-answer="a" data-explanation="Multifactor authentication adds another proof beyond the password."><legend>2. What does multifactor authentication add?</legend><label class="quiz-option"><input type="radio" name="q2" value="a" required> An additional verification factor</label><label class="quiz-option"><input type="radio" name="q2" value="b"> A public copy of your password</label><label class="quiz-option"><input type="radio" name="q2" value="c"> A guarantee against every attack</label><p class="question-feedback"></p></fieldset>
-            <fieldset class="quiz-question" data-answer="c" data-explanation="A separate trusted contact method can confirm whether a request is genuine."><legend>3. You receive an unexpected urgent payment request. What should you do?</legend><label class="quiz-option"><input type="radio" name="q3" value="a" required> Reply with account details immediately</label><label class="quiz-option"><input type="radio" name="q3" value="b"> Open every attachment to investigate</label><label class="quiz-option"><input type="radio" name="q3" value="c"> Verify the request through a separate trusted channel</label><p class="question-feedback"></p></fieldset>
-            <fieldset class="quiz-question" data-answer="b" data-explanation="Backups are only useful if they are available and can be restored."><legend>4. Why should backups be tested?</legend><label class="quiz-option"><input type="radio" name="q4" value="a" required> To disable security updates</label><label class="quiz-option"><input type="radio" name="q4" value="b"> To confirm important data can actually be recovered</label><label class="quiz-option"><input type="radio" name="q4" value="c"> To share files publicly</label><p class="question-feedback"></p></fieldset>
-            <button class="btn btn-primary" type="submit">Check answers</button><p class="quiz-result" aria-live="polite"></p>
-        </form></div></section>
+        <section class="course-hero"><div class="container flex flex-col gap-2">
+            <a class="course-back inline-flex items-center" href="index.html#courses">← All courses</a>
+            <span class="course-eyebrow">COURSE 01 · AUTHORIZED SECURITY TESTING</span>
+            <h1>Ethical Hacking 💻</h1>
+            <p>Learn how security professionals assess systems with permission, document risks, and help organizations strengthen their defenses. Practice only in systems you own or have explicit authorization to test.</p>
+            <a class="btn btn-primary" href="#quiz">Take the quiz ↓</a>
+        </div></section>
+        <section class="course-content"><div class="container">
+            <h2>Course notes</h2>
+            <div class="lesson-grid">
+                <article class="lesson-card"><span>01</span><h3>Permission and scope</h3><p>Every legitimate assessment starts with written authorization. Scope defines which systems, dates, and methods are allowed, and what must remain off limits.</p></article>
+                <article class="lesson-card"><span>02</span><h3>Assess, don't assume</h3><p>Security testing uses a planned process to identify and verify weaknesses while minimizing disruption. Findings should be evidence-based and reproducible by the owner.</p></article>
+                <article class="lesson-card"><span>03</span><h3>Report and remediate</h3><p>A useful report explains impact, evidence, and practical mitigations. The goal is reducing risk, then confirming that agreed fixes work.</p></article>
+            </div>
+        </div></section>
+        <section class="quiz-section" id="quiz"><div class="container">
+            <h2>Knowledge check</h2><p class="quiz-intro">Choose one answer for each question, then check your score.</p>
+            <form class="quiz-form">
+                <fieldset class="quiz-question" data-answer="b" data-explanation="Written permission and a clear scope come first."><legend>1. What must be established before a security assessment?</legend><label class="quiz-option"><input type="radio" name="q1" value="a" required> A public announcement</label><label class="quiz-option"><input type="radio" name="q1" value="b"> Written authorization and scope</label><label class="quiz-option"><input type="radio" name="q1" value="c"> A list of random targets</label><p class="question-feedback"></p></fieldset>
+                <fieldset class="quiz-question" data-answer="a" data-explanation="The scope identifies what is permitted and what is excluded."><legend>2. What does an assessment scope define?</legend><label class="quiz-option"><input type="radio" name="q2" value="a" required> Authorized systems and boundaries</label><label class="quiz-option"><input type="radio" name="q2" value="b"> The tester's personal device settings</label><label class="quiz-option"><input type="radio" name="q2" value="c"> A guarantee that no issue exists</label><p class="question-feedback"></p></fieldset>
+                <fieldset class="quiz-question" data-answer="c" data-explanation="A responsible report helps the owner understand and fix risk."><legend>3. What is the main purpose of reporting a verified finding?</legend><label class="quiz-option"><input type="radio" name="q3" value="a" required> To embarrass the organization</label><label class="quiz-option"><input type="radio" name="q3" value="b"> To publish private data</label><label class="quiz-option"><input type="radio" name="q3" value="c"> To explain risk and support remediation</label><p class="question-feedback"></p></fieldset>
+                <fieldset class="quiz-question" data-answer="b" data-explanation="Testing must stay within the explicitly approved environment."><legend>4. Where should beginners practice security testing?</legend><label class="quiz-option"><input type="radio" name="q4" value="a" required> Any internet-connected system</label><label class="quiz-option"><input type="radio" name="q4" value="b"> A lab they own or are authorized to use</label><label class="quiz-option"><input type="radio" name="q4" value="c"> A neighbor's network</label><p class="question-feedback"></p></fieldset>
+                <button class="btn btn-primary" type="submit">Check answers</button><p class="quiz-result" aria-live="polite"></p>
+            </form>
+        </div></section>
     </main>
 </body>
 </html>
